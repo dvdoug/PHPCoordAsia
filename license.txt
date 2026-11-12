@@ -151,12 +151,5 @@ Creative Commons is not a party to its public licenses. Notwithstanding, Creativ
 
 Creative Commons may be contacted at creativecommons.org.
 
-PatchJGD height grid
---------------------
-
-hyokorevBM_jgd2024_h.par
-Geospatial Information Authority of Japan
+PatchJGD height grid from Geospatial Information Authority of Japan
 Public Data License (PDL) 1.0
-https://www.gsi.go.jp/sokuchikijun/sokuchikijun41012.html
-Downloaded 2026-10-03 (published 2025-04-01, Ver.1.0.0).
-
